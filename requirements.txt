@@ -1,0 +1,8 @@
+
+streamlit
+spacy
+sentence-transformers
+transformers
+torch
+numpy
+scikit-learn
